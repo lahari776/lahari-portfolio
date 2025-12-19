@@ -1,0 +1,147 @@
+:root {
+  --primary: #7c83fd;
+  --dark: #2e2e3a;
+  --light: #f7f8ff;
+  --text: #555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* NAV */
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav ul li a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--dark);
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: var(--dark);
+}
+
+.hero p {
+  margin-top: 15px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin: 5px;
+}
+
+.primary {
+  background: var(--primary);
+  color: white;
+}
+
+.secondary {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+/* SECTIONS */
+.section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--dark);
+}
+
+.soft-bg {
+  background: var(--light);
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  flex: 1;
+}
+
+/* PROJECTS */
+.project {
+  margin-bottom: 40px;
+}
+
+.project span {
+  color: var(--primary);
+  font-size: 0.9rem;
+}
+
+/* ACHIEVEMENTS */
+.achievements li {
+  margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact-links a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: var(--primary);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--light);
+}
